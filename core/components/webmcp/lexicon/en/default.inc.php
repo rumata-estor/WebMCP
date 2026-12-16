@@ -1,0 +1,55 @@
+<?php
+/** Originally developed by Alexander Palochkin. Copyright (c) 2026.
+ * GPLv3 with Section 7(b) attribution; see LICENSE and ADDITIONAL-TERMS.md.
+ */
+$_lang['webmcp'] = 'WebMCP';
+$_lang['webmcp_menu_desc'] = 'Configure read-only browser tools for public website content.';
+$_lang['webmcp_overview'] = 'Overview';
+$_lang['webmcp_content'] = 'Content';
+$_lang['webmcp_tools'] = 'Tools';
+$_lang['webmcp_testing'] = 'Testing';
+$_lang['webmcp_about'] = 'About and licence';
+$_lang['webmcp_intro'] = 'WebMCP lets compatible browser agents read public website content through structured tools. It does not grant access to the MODX manager or modify website content.';
+$_lang['webmcp_development_notice'] = 'Development version: public tools are not activated yet. Saved settings are for preparation only; no public endpoint or script injection is enabled.';
+$_lang['webmcp_status'] = 'Public integration';
+$_lang['webmcp_inactive'] = 'Not active (development build)';
+$_lang['webmcp_settings_link'] = 'Open system settings';
+$_lang['webmcp_settings_hint'] = 'Select the webmcp namespace in System Settings to edit the values below. Changes are saved using the native MODX settings editor.';
+$_lang['webmcp_setting_value'] = 'Current value';
+$_lang['webmcp_empty'] = 'Not configured';
+$_lang['webmcp_yes'] = 'Yes';
+$_lang['webmcp_no'] = 'No';
+$_lang['webmcp_detected_contexts'] = 'Detected contexts (excluding system contexts)';
+$_lang['webmcp_detected_contexts_desc'] = 'Only explicitly approved contexts may be used. Discovery alone does not grant access.';
+$_lang['webmcp_discovery_error'] = 'Context discovery failed. Check the MODX error log.';
+$_lang['webmcp_testing_intro'] = 'This screen reports configuration readiness only. A live anonymous content test is not available in this development build.';
+$_lang['webmcp_test_contexts'] = 'At least one context has been selected';
+$_lang['webmcp_test_tools'] = 'At least one built-in tool has been selected';
+$_lang['webmcp_test_runtime'] = 'Public runtime verification';
+$_lang['webmcp_not_tested'] = 'Not tested';
+$_lang['webmcp_author'] = 'Originally developed by Alexander Palochkin. Copyright (c) 2026 Alexander Palochkin.';
+$_lang['webmcp_licence'] = 'GNU GPL version 3 with mandatory original author attribution under Section 7(b). See LICENSE and ADDITIONAL-TERMS.md in the component directory.';
+$_lang['webmcp_tool_get_site_info'] = 'Site information';
+$_lang['webmcp_tool_get_site_info_desc'] = 'Returns public metadata from the home page.';
+$_lang['webmcp_tool_get_navigation'] = 'Site navigation';
+$_lang['webmcp_tool_get_navigation_desc'] = 'Lists permitted child pages of a selected parent in the current context.';
+$_lang['webmcp_tool_search_content'] = 'Content search';
+$_lang['webmcp_tool_search_content_desc'] = 'Searches public text in bounded candidate batches; results may require pagination.';
+$_lang['webmcp_tool_get_page'] = 'Page content';
+$_lang['webmcp_tool_get_page_desc'] = 'Returns the extracted public text and metadata of a permitted page.';
+$_lang['webmcp_tool_get_section'] = 'Section content';
+$_lang['webmcp_tool_get_section_desc'] = 'Returns the public section content and its permitted direct child pages.';
+$_lang['webmcp_tool_get_page_metadata'] = 'Page metadata';
+$_lang['webmcp_tool_get_page_metadata_desc'] = 'Returns public title, description, language, attribution and available publication dates.';
+$_lang['setting_webmcp.enabled'] = 'Enable WebMCP';
+$_lang['setting_webmcp.enabled_desc'] = 'Allows activation after the public integration is available. Off by default. In this development build it does not expose any tools.';
+$_lang['setting_webmcp.contexts'] = 'Approved contexts';
+$_lang['setting_webmcp.contexts_desc'] = 'Comma-separated context keys, for example web,en. Empty means no contexts are allowed. The manager and root contexts are never allowed.';
+$_lang['setting_webmcp.excluded_resources'] = 'Excluded resources and sections';
+$_lang['setting_webmcp.excluded_resources_desc'] = 'Comma-separated resource IDs. Exclusion applies to the selected resource and all descendants. Empty means no additional manual exclusions.';
+$_lang['setting_webmcp.excluded_templates'] = 'Excluded templates';
+$_lang['setting_webmcp.excluded_templates_desc'] = 'Comma-separated template IDs. Resources using these templates and their descendants are excluded.';
+$_lang['setting_webmcp.include_hidden'] = 'Include resources hidden from menus';
+$_lang['setting_webmcp.include_hidden_desc'] = 'Allow otherwise public resources marked Hide from menus. Off by default. This never bypasses publication or access restrictions.';
+$_lang['setting_webmcp.enabled_tools'] = 'Enabled tools';
+$_lang['setting_webmcp.enabled_tools_desc'] = 'Comma-separated built-in tool identifiers shown in the Tools tab. Empty disables all tools. Unknown identifiers must not be used.';

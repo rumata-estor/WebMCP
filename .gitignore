@@ -1,0 +1,5 @@
+/dist/
+/vendor/
+/node_modules/
+*.transport.zip
+__pycache__/

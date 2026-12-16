@@ -1,0 +1,12 @@
+/* Originally developed by Alexander Palochkin. Copyright (c) 2026.
+   GPLv3 with Section 7(b) attribution; see LICENSE and ADDITIONAL-TERMS.md. */
+.webmcp-panel {max-width: 1080px; padding: 24px; line-height: 1.55; color: inherit;}
+.webmcp-panel h2 {font-size: 24px; margin: 0 0 15px;}
+.webmcp-panel h3 {font-size: 18px; margin-bottom: 12px;}
+.webmcp-panel p {margin: 8px 0;}
+.webmcp-panel nav {display:flex; flex-wrap:wrap; gap:16px; padding:14px 0; border-bottom:1px solid #d5d9de;}
+.webmcp-panel section {padding:22px 0; border-bottom:1px solid #d5d9de;}
+.webmcp-notice {border-left:4px solid #b78a20; padding:12px; background:rgba(183,138,32,.08);}
+.webmcp-setting {padding:12px 0; border-bottom:1px solid #d5d9de;}
+.webmcp-value {overflow-wrap:anywhere; margin-top:8px; font-family:inherit;}
+.webmcp-panel code {overflow-wrap:anywhere;}

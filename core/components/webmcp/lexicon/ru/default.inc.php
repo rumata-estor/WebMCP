@@ -1,0 +1,55 @@
+<?php
+/** Originally developed by Alexander Palochkin. Copyright (c) 2026.
+ * GPLv3 with Section 7(b) attribution; see LICENSE and ADDITIONAL-TERMS.md.
+ */
+$_lang['webmcp'] = 'WebMCP';
+$_lang['webmcp_menu_desc'] = 'Настройка браузерных инструментов чтения публичного контента сайта.';
+$_lang['webmcp_overview'] = 'Обзор';
+$_lang['webmcp_content'] = 'Контент';
+$_lang['webmcp_tools'] = 'Инструменты';
+$_lang['webmcp_testing'] = 'Тестирование';
+$_lang['webmcp_about'] = 'О компоненте и лицензия';
+$_lang['webmcp_intro'] = 'WebMCP позволяет совместимым браузерным ИИ-агентам читать публичный контент сайта через структурированные инструменты. Он не предоставляет доступ к менеджеру MODX и не изменяет содержимое сайта.';
+$_lang['webmcp_development_notice'] = 'Версия в разработке: публичные инструменты пока не активированы. Настройки сохраняются для подготовки; публичный API и подключение скрипта отключены.';
+$_lang['webmcp_status'] = 'Публичная интеграция';
+$_lang['webmcp_inactive'] = 'Не активирована (версия в разработке)';
+$_lang['webmcp_settings_link'] = 'Открыть системные настройки';
+$_lang['webmcp_settings_hint'] = 'Для изменения перечисленных параметров выберите пространство имён webmcp в системных настройках. Значения сохраняются штатным редактором настроек MODX.';
+$_lang['webmcp_setting_value'] = 'Текущее значение';
+$_lang['webmcp_empty'] = 'Не настроено';
+$_lang['webmcp_yes'] = 'Да';
+$_lang['webmcp_no'] = 'Нет';
+$_lang['webmcp_detected_contexts'] = 'Обнаруженные контексты (без системных)';
+$_lang['webmcp_detected_contexts_desc'] = 'Использоваться могут только явно разрешённые контексты. Само обнаружение контекста не предоставляет доступа.';
+$_lang['webmcp_discovery_error'] = 'Не удалось обнаружить контексты. Проверьте журнал ошибок MODX.';
+$_lang['webmcp_testing_intro'] = 'На этом экране отображается только готовность настроек. Проверка реальной выдачи анонимного контента в этой версии пока недоступна.';
+$_lang['webmcp_test_contexts'] = 'Выбран хотя бы один контекст';
+$_lang['webmcp_test_tools'] = 'Выбран хотя бы один встроенный инструмент';
+$_lang['webmcp_test_runtime'] = 'Проверка публичного механизма';
+$_lang['webmcp_not_tested'] = 'Не проверено';
+$_lang['webmcp_author'] = 'Первоначальный автор — Александр Палочкин. Copyright (c) 2026 Alexander Palochkin.';
+$_lang['webmcp_licence'] = 'GNU GPL версии 3 с обязательным сохранением первоначального авторства согласно разделу 7(b). См. LICENSE и ADDITIONAL-TERMS.md в каталоге компонента.';
+$_lang['webmcp_tool_get_site_info'] = 'Информация о сайте';
+$_lang['webmcp_tool_get_site_info_desc'] = 'Возвращает публичные метаданные главной страницы.';
+$_lang['webmcp_tool_get_navigation'] = 'Навигация по сайту';
+$_lang['webmcp_tool_get_navigation_desc'] = 'Возвращает разрешённые дочерние страницы выбранного раздела в текущем контексте.';
+$_lang['webmcp_tool_search_content'] = 'Поиск контента';
+$_lang['webmcp_tool_search_content_desc'] = 'Ищет совпадения в публичном тексте ограниченными порциями; для просмотра всех результатов может потребоваться постраничная выборка.';
+$_lang['webmcp_tool_get_page'] = 'Содержимое страницы';
+$_lang['webmcp_tool_get_page_desc'] = 'Возвращает извлечённый публичный текст и метаданные разрешённой страницы.';
+$_lang['webmcp_tool_get_section'] = 'Содержимое раздела';
+$_lang['webmcp_tool_get_section_desc'] = 'Возвращает публичное содержимое раздела и его разрешённые непосредственные дочерние страницы.';
+$_lang['webmcp_tool_get_page_metadata'] = 'Метаданные страницы';
+$_lang['webmcp_tool_get_page_metadata_desc'] = 'Возвращает публичные заголовок, описание, язык, авторство и доступные даты публикации.';
+$_lang['setting_webmcp.enabled'] = 'Включить WebMCP';
+$_lang['setting_webmcp.enabled_desc'] = 'Разрешает активацию после готовности публичной интеграции. По умолчанию выключено. В этой версии не открывает доступ к инструментам.';
+$_lang['setting_webmcp.contexts'] = 'Разрешённые контексты';
+$_lang['setting_webmcp.contexts_desc'] = 'Ключи контекстов через запятую, например web,en. Пустое значение запрещает все контексты. Системные контексты mgr и root всегда запрещены.';
+$_lang['setting_webmcp.excluded_resources'] = 'Исключённые ресурсы и разделы';
+$_lang['setting_webmcp.excluded_resources_desc'] = 'ID ресурсов через запятую. Исключается выбранный ресурс и все его потомки. Пустое значение означает отсутствие дополнительных ручных исключений.';
+$_lang['setting_webmcp.excluded_templates'] = 'Исключённые шаблоны';
+$_lang['setting_webmcp.excluded_templates_desc'] = 'ID шаблонов через запятую. Ресурсы на этих шаблонах и их потомки исключаются.';
+$_lang['setting_webmcp.include_hidden'] = 'Включать скрытые из меню ресурсы';
+$_lang['setting_webmcp.include_hidden_desc'] = 'Разрешает доступ к публичным ресурсам с флагом «Скрыть из меню». По умолчанию выключено. Не отменяет проверку публикации и прав доступа.';
+$_lang['setting_webmcp.enabled_tools'] = 'Разрешённые инструменты';
+$_lang['setting_webmcp.enabled_tools_desc'] = 'Идентификаторы встроенных инструментов через запятую, см. вкладку «Инструменты». Пустое значение отключает все инструменты. Неизвестные идентификаторы использовать нельзя.';
