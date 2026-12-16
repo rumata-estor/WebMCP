@@ -1,5 +1,7 @@
 # WebMCP security policy
 
+[Русская версия](SECURITY.ru.md)
+
 Original author: Alexander Palochkin (https://alex-palochkin.com/).
 GPLv3 with Section 7(b) attribution; see LICENSE and ADDITIONAL-TERMS.md.
 
@@ -40,7 +42,7 @@ No public endpoint or automatic registration is enabled.
 
 ## Reporting
 
-Use GitHub private vulnerability reporting if enabled for this repository.
+Use [GitHub private vulnerability reporting](https://github.com/rumata-estor/WebMCP/security/advisories/new). Reports in English or Russian are welcome.
 Otherwise contact the maintainer using the private contact channel published
 on the original author's website (https://alex-palochkin.com/). Do not post
 exploitable details, secrets, or production data in a public issue. Include

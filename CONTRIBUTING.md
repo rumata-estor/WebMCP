@@ -32,3 +32,5 @@ gates remain open. See SECURITY.md and SECURITY-REVIEW.md.
 
 For suspected exploitable vulnerabilities, use the private reporting route
 in SECURITY.md rather than publishing exploit details in an issue.
+
+English and Russian are both welcome. Submit fixes from a fork via a pull request targeting main.
